@@ -1,0 +1,5 @@
+# Moraine Motel Accounting Agent
+# Python 3.11+ required (uses built-in sqlite3, no external deps for core)
+# Optional: uncomment for enhanced features
+# tabulate>=0.9.0       # prettier table output
+# rich>=13.0            # colored terminal output
